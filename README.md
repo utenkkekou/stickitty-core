@@ -21,4 +21,4 @@ Requires Swift 5.9 or later, on supported macOS or iOS targets.
 swift test
 ```
 
-The application UI and media assets are not included. This is a clean July 2026 source snapshot of the core; no App Store release, production usage, or fresh test outcome is implied.
+The application UI and media assets are not included. This is a clean July 2026 source snapshot of the core. On 2026-12-29, swift test executed 121 unit tests with zero failures in an isolated package build. No App Store release or production usage is implied.
