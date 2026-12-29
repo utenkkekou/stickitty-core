@@ -1,0 +1,42 @@
+{
+  "capture": {
+    "maxThrowsPerEncounter": 5,
+    "retryChancesPerPhoto": 1,
+    "baseCatchRate": 0.35,
+    "itemBonus": { "food": 0.0, "sausage": 0.12, "can": 0.25 },
+    "calmHitBonus": 0.10,
+    "scaredPenalty": 0.15,
+    "fleeThresholdScaredCount": 2,
+    "missedRetryBonus": 0.10
+  },
+  "economy": {
+    "dailyCheckinReward": { "food": 3, "water": 1 },
+    "stepsPerFood": 1000,
+    "dailyStepFoodCap": 5,
+    "newUserGift": { "food": 10, "sausage": 3, "can": 1 }
+  },
+  "affinity": {
+    "expPerFeed": { "food": 5, "sausage": 10, "can": 20 },
+    "expPerPet": 2,
+    "dailyPetExpCap": 10,
+    "expPerToyPlay": 8,
+    "dailyToyPlays": 2,
+    "levelThresholds": [0, 30, 80, 160, 280, 450],
+    "expPerReunion": 15
+  },
+  "minigame": {
+    "mergeCafe": {
+      "boardSize": 6,
+      "energyCap": 50,
+      "energyRegenMinutes": 10,
+      "energyPerSpawn": 1,
+      "activeOrderSlots": 3,
+      "orderRewardTiers": {
+        "low":  { "food": 1 },
+        "mid":  { "food": 2, "can": 0 },
+        "high": { "can": 1, "toy": 1 }
+      },
+      "dailyRewardCap": { "food": 6, "can": 1, "toy": 1 }
+    }
+  }
+}
